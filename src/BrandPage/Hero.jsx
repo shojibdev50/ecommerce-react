@@ -8,7 +8,7 @@ const Hero = () =>{
 
                   
                   <div className="hero-btn">
-                    <button>SHOP NOW</button>
+                    <button>SHOP NOW!</button>
                    <button className="c-btn">CaTeGORY</button>
                   </div>
 
